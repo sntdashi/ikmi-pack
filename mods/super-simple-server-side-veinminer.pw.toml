@@ -1,0 +1,13 @@
+name = "Super Simple Server Side Veinminer"
+filename = "super-simple-server-side-veinminer-1.0.1-1.21.11.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/DZwbJ3Pr/versions/ZrtWEeUL/super-simple-server-side-veinminer-1.0.1-1.21.11.jar"
+hash-format = "sha1"
+hash = "0cece100ae45b0eb68f2ec9b6750ee58a2a89a17"
+
+[update]
+[update.modrinth]
+mod-id = "DZwbJ3Pr"
+version = "ZrtWEeUL"

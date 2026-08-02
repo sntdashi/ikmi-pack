@@ -1,0 +1,76 @@
+hash-format = "sha256"
+
+[[files]]
+file = "mods/chatanimation.pw.toml"
+hash = "e6f4247da75deaff5883147b3f6a553664e09fcfe3848f58dabd3900aa14fe2a"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "6b408e7b83e9b769fcafe9216c6f6a528d8930c6d34f7984a9e42119b5ac7d44"
+metafile = true
+
+[[files]]
+file = "mods/collective.pw.toml"
+hash = "9f24398f13e6e933d0ac1295598e4036a0e84b73589fe0a525106d1d0f0a4bd5"
+metafile = true
+
+[[files]]
+file = "mods/fabric-api.pw.toml"
+hash = "d56472575fd3163513215b75baca2ec03551082596227e7e7934018c681045fb"
+metafile = true
+
+[[files]]
+file = "mods/fabric-language-kotlin.pw.toml"
+hash = "60a662e6f7f747b45234a330ab108e79efd7b574b70b7b607791bea150429335"
+metafile = true
+
+[[files]]
+file = "mods/ferrite-core.pw.toml"
+hash = "4385a242de62d01f91894aa2b011bb53cfdcfbdd4d950def81ec78aba7be66a3"
+metafile = true
+
+[[files]]
+file = "mods/fzzy-config.pw.toml"
+hash = "445ed2b545230e781263b57b457278bc7fdda188ace727de8eccc881640b9017"
+metafile = true
+
+[[files]]
+file = "mods/inventory-sorter-button.pw.toml"
+hash = "712db16822c00f40f077fe3c9c18f694a3aa6770267eb5fc3e2e8148a93166fe"
+metafile = true
+
+[[files]]
+file = "mods/lithium.pw.toml"
+hash = "34f69fcc3b2fb7007a4672ee278d5b8f6e804da900e07d3b589757962348eb70"
+metafile = true
+
+[[files]]
+file = "mods/pneumono_core.pw.toml"
+hash = "8a5bdf321f2176a9cc6bf84874e5aea8db091514aa01fe78a764328ae5894038"
+metafile = true
+
+[[files]]
+file = "mods/pneumono_gravestones.pw.toml"
+hash = "0a8d970dbc9e4005c0334a2ce4b9416cf747471e0be43fe45ebff6cb9ed29770"
+metafile = true
+
+[[files]]
+file = "mods/simple-voice-chat.pw.toml"
+hash = "6b35e52ec0e64ddf08f3e0edfdc25822ca1958665aa694fc8c97d2a479a5d658"
+metafile = true
+
+[[files]]
+file = "mods/super-simple-server-side-veinminer.pw.toml"
+hash = "4f00caf2880d3b6c4d400eed1abcbb82a48f85337dce9ce3d997db127ba1e181"
+metafile = true
+
+[[files]]
+file = "mods/trade-cycling.pw.toml"
+hash = "15fd1207aca4bcf9128eee384ebb67ddbed9d99cfb9134eb2de61b92ba98e413"
+metafile = true
+
+[[files]]
+file = "mods/tree-harvester.pw.toml"
+hash = "aa1242f91a1c16bb362a4decb6f127295bf2de133ebb34da1765192280c6d94d"
+metafile = true

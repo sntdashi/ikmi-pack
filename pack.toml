@@ -1,0 +1,16 @@
+name = "IKMIPackServer"
+author = "rawzn"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "66c534fd85dbb324f362c8166af2bb3151c61324547cedb14fe42713891c74b4"
+
+[versions]
+fabric = "0.19.3"
+minecraft = "1.21.11"
+
+[options]
+acceptable-game-versions = [".21.1", "1.21", "1.21.1"]

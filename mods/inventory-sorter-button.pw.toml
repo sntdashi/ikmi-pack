@@ -1,0 +1,13 @@
+name = "ISB - Inventory Sorter Button"
+filename = "fabric-1.21.9_1.21.11.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/EvClqrPn/versions/h7zcpT0n/fabric-1.21.9_1.21.11.jar"
+hash-format = "sha1"
+hash = "ded0fd591248ebbc474b563e2aba173b1b4afe6e"
+
+[update]
+[update.modrinth]
+mod-id = "EvClqrPn"
+version = "h7zcpT0n"
